@@ -7,9 +7,13 @@
 ![Gradio](https://img.shields.io/badge/Gradio-UI-orange)
 
 ## 📌 Overview
-**MANAS** (Sanskrit for "the mind" or "sensory processor") is a deterministic Retrieval-Augmented Generation (RAG) architecture designed to bridge modern Cognitive Behavioral Therapy (CBT) with ancient cultural wisdom. 
+Most digital mental health tools fail because they treat human emotion as a text-prediction problem. **This architecture** treats emotion as a mathematical coordinate. 
 
-Standard Large Language Models (LLMs) often struggle with complex emotional nuance, defaulting to generic advice and suffering from "sycophancy" (inappropriately reinforcing negative loops). MANAS solves this by replacing simulated empathy with deterministic, culturally grounded wisdom mathematically extracted from the 17,887 Shlokas of the Valmiki Ramayana.
+While standard Large Language Models (LLMs) attempt to simulate empathy, they frequently suffer from "sycophancy" (inappropriately reinforcing negative thought loops) and toxic positivity because their underlying 384-dimensional embeddings capture linguistic noise rather than pure feeling. 
+
+**The Core Engine:** This system solves the sycophancy problem by introducing a custom **Hybrid Lexical and Semantic Engine**. Instead of relying on standard internet embeddings, the pipeline performs a targeted dimensionality transformation—mathematically compressing raw user distress down into a strict **9-Dimensional Emotion Vector Space** based on the ancient *Navarasa* psychological framework. 
+
+By calculating the exact geometric coordinates of a user's emotional state, the architecture deterministically retrieves culturally grounded Cognitive Behavioral Therapy (CBT) reframes from a highly verified classical corpus (17,887 text vectors). It replaces the hollow probability of a chatbot with the verifiable endurance of classical wisdom.
 
 ## 🏗️ System Architecture
 The pipeline orchestrates multiple interacting subsystems to ensure strict psychological safety and cultural accuracy:
