@@ -1,0 +1,12 @@
+sentence-transformers
+pinecone-client
+transformers
+accelerate
+huggingface_hub
+tokenizers
+nltk
+pandas
+numpy
+torch
+gradio
+python-dotenv
